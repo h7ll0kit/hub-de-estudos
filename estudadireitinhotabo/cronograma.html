@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma Semanal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-container">
+    
+    <header class="page-header">
+        <div class="page-logo">*</div>
+        <hr class="header-line">
+    </header>
+
+    <main class="page-content">
+    <h1 class="page-title">CRONOGRAMA SEMANAL</h1>
+    <p class="page-subtitle">SUAS MATÉRIAS E HORÁRIOS ORGANIZADOS</p>
+
+    <div class="schedule-container">
+        <form id="schedule-form">
+            <input type="text" id="subject-input" placeholder="Matéria" required>
+            <input type="text" id="time-input" placeholder="Horário (ex: 10:00 - 11:30)" required>
+            <button type="submit" class="add-button">Adicionar</button>
+        </form>
+        
+        <ul id="schedule-list">
+            </ul>
+    </div>
+</main>
+
+    <a href="index.html" class="back-button">INÍCIO</a>
+
+<script src="cronograma_script.js"></script>
+</body>
+</html>
